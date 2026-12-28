@@ -72,5 +72,12 @@
 `Python` `Jupyter` `Bioinformatics`
 
 ### 📊 GitHub Analytics
+<div align="center">
+
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alex-Roberts27&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alex-Roberts27&layout=compact&theme=radical)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Alex-Roberts27&theme=radical)](https://git.io/streak-stats)
+
+</div>
 
 ### 🤝 Let's Connect! 
