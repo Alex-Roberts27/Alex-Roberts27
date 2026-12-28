@@ -15,7 +15,7 @@
 
 ## Hi there 👋
 
-🔬 About Me:
+### 🔬 About Me:
 
 - 🔭 I’m currently working on analyzing bulk RNA-seq data for our laboratory for two experiments.
 - 🌱 I’m currently learning how to use R for Bioconductor.
@@ -25,4 +25,11 @@
 - 📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/alex-roberts27/) or (https://alexanderrobertsbio.com/).
 - ⚡ Fun fact: I love swimming. My favorite event is the 200 free.
 
+### 🛠️ Technical Skills
 
+### 📌 Featured Projects
+**https://github.com/Alex-Roberts27/BulkRNA-Seq_Analysis**
+
+### 📊 GitHub Analytics
+
+### 🤝 Let's Connect! 
