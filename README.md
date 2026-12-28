@@ -15,12 +15,9 @@
 
 ## Hi there 👋
 
-<!--
-**Alex-Roberts27/Alex-Roberts27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-About Me:
+🔬 About Me:
 
-- 🔭 I’m currently working on analyzing RNA-seq data for our laboratory for two experiments. The Repositories are public.
+- 🔭 I’m currently working on analyzing bulk RNA-seq data for our laboratory for two experiments.
 - 🌱 I’m currently learning how to use R for Bioconductor.
 - 👯 I’m looking to collaborate on nothing for now.
 - 🤔 I’m looking for help understanding Bioconductor.
