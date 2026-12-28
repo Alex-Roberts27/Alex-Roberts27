@@ -13,9 +13,9 @@
   />
 </picture>
 
-## Hi there 👋
+# Hi there 👋
 
-### 🔬 About Me:
+## 🔬 About Me:
 
 - 🔭 I’m currently working on analyzing bulk RNA-seq data for our laboratory for two experiments.
 - 🌱 I’m currently learning how to use R for Bioconductor.
@@ -25,7 +25,7 @@
 - 📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/alex-roberts27/) or (https://alexanderrobertsbio.com/).
 - ⚡ Fun fact: I love swimming. My favorite event is the 200 free.
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 <div align="center">
 
@@ -60,7 +60,7 @@
 <!--Levels are None, Basic, Intermediate, Advanced, Expert-->
 </div>
 
-### 📌 Featured Projects
+## 📌 Featured Projects
 ### 🧠 [BulkRNA-Seq_Analysis](https://github.com/Alex-Roberts27/BulkRNA-Seq_Analysis)
 
 **Comprehensive bulk RNA-seq tutorial for biological data**
@@ -71,11 +71,11 @@
 
 `Python` `Jupyter` `Bioinformatics`
 
-### 📊 GitHub Analytics
+## 📊 GitHub Analytics
 <div align="center">
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alex-Roberts27&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alex-Roberts27&layout=compact&theme=radical)
+<!-- ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alex-Roberts27&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alex-Roberts27&layout=compact&theme=radical) -->
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Alex-Roberts27&theme=radical)](https://git.io/streak-stats)
 
