@@ -27,6 +27,38 @@
 
 ### 🛠️ Technical Skills
 
+<div align="center">
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-Basic-276DC3?logo=r&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-None-4EAA25?logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-None-4169E1?logo=postgresql&logoColor=white)
+
+### Data Science & ML
+
+![Pandas](https://img.shields.io/badge/Pandas-Intermediate-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Basic-013243?logo=numpy&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-None-F7931E?logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-None-FF6F00?logo=tensorflow&logoColor=white)
+
+### Bioinformatics
+
+![Bioconductor](https://img.shields.io/badge/Bioconductor-None-188196)
+![DESeq2](https://img.shields.io/badge/DESeq2-Intermediate-2E8B57)
+![GSEA](https://img.shields.io/badge/GSEA-Basic-E05D44)
+![Galaxy](https://img.shields.io/badge/Galaxy-None-2C3E50)
+
+### Tools & Infrastructure
+
+![Jupyter](https://img.shields.io/badge/Jupyter-Intermediate-F37626?logo=jupyter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-None-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-None-F05032?logo=git&logoColor=white)
+![HPC](https://img.shields.io/badge/HPC-None-000000)
+
+</div>
+
 ### 📌 Featured Projects
 **https://github.com/Alex-Roberts27/BulkRNA-Seq_Analysis**
 
