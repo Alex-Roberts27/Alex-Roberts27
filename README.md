@@ -57,10 +57,19 @@
 ![Git](https://img.shields.io/badge/Git-None-F05032?logo=git&logoColor=white)
 ![HPC](https://img.shields.io/badge/HPC-None-000000)
 
+<!--Levels are None, Basic, Intermediate, Advanced, Expert-->
 </div>
 
 ### 📌 Featured Projects
-**https://github.com/Alex-Roberts27/BulkRNA-Seq_Analysis**
+### 🧠 [BulkRNA-Seq_Analysis]([https://github.com/your-username/your-repo](https://github.com/Alex-Roberts27/BulkRNA-Seq_Analysis))
+
+**Comprehensive bulk RNA-seq tutorial for biological data**
+
+* Educational resource for analyzing bulk RNA-seq data
+* Uses Python and PyDESeq
+* Colab notebook with step-by-step explanations
+
+`Python` `Jupyter` `Bioinformatics`
 
 ### 📊 GitHub Analytics
 
