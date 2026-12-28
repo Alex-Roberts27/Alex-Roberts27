@@ -31,33 +31,35 @@
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-Basic-276DC3?logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-None-4EAA25?logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-None-4169E1?logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Intermediate-2EA043?logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-Basic-58A6FF?logo=r&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-None-6E7681?logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-None-6E7681?logo=postgresql&logoColor=white)
 
 ### Data Science & ML
 
-![Pandas](https://img.shields.io/badge/Pandas-Intermediate-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Basic-013243?logo=numpy&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-None-F7931E?logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-None-FF6F00?logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Intermediate-2EA043?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Basic-58A6FF?logo=numpy&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-None-6E7681?logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-None-6E7681?logo=tensorflow&logoColor=white)
 
 ### Bioinformatics
 
-![Bioconductor](https://img.shields.io/badge/Bioconductor-None-188196)
-![DESeq2](https://img.shields.io/badge/DESeq2-Intermediate-2E8B57)
-![GSEA](https://img.shields.io/badge/GSEA-Basic-E05D44)
-![Galaxy](https://img.shields.io/badge/Galaxy-None-2C3E50)
+![Bioconductor](https://img.shields.io/badge/Bioconductor-None-6E7681)
+![DESeq2](https://img.shields.io/badge/DESeq2-Intermediate-2EA043)
+![GSEA](https://img.shields.io/badge/GSEA-Basic-58A6FF)
+![Galaxy](https://img.shields.io/badge/Galaxy-None-6E7681)
 
 ### Tools & Infrastructure
 
-![Jupyter](https://img.shields.io/badge/Jupyter-Intermediate-F37626?logo=jupyter&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-None-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-None-F05032?logo=git&logoColor=white)
-![HPC](https://img.shields.io/badge/HPC-None-000000)
+![Jupyter](https://img.shields.io/badge/Jupyter-Intermediate-2EA043?logo=jupyter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-None-6E7681?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-None-6E7681?logo=git&logoColor=white)
+![HPC](https://img.shields.io/badge/HPC-None-6E7681)
 
 <!--Levels are None, Basic, Intermediate, Advanced, Expert-->
+<!--Colors: None — 6E7681, Basic — 58A6FF, Intermediate — 2EA043, Advanced — D29922, Expert — F85149-->
+
 </div>
 
 ## 📌 Featured Projects
