@@ -61,7 +61,7 @@
 </div>
 
 ### 📌 Featured Projects
-### 🧠 [BulkRNA-Seq_Analysis](https://github.com/Alex-Roberts27/BulkRNA-Seq Analysis)
+### 🧠 [BulkRNA-Seq_Analysis](https://github.com/Alex-Roberts27/BulkRNA-SeqAnalysis)
 
 **Comprehensive bulk RNA-seq tutorial for biological data**
 
